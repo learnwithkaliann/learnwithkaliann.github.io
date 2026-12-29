@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn with KaliAnn | Shop My Outfits</title>
+<meta name="description" content="Shop every piece from Learn with KaliAnn's granola goth, cottagecore and crunchy mom outfits. Earthy, cozy and a little witchy.">
+<meta name="p:domain_verify" content="">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, calm, outdoorsy-elegant gift list
+   IDEA: a trail guide card you'd tuck in a backpack
+   PICTURE: layered mountains at dusk with a small campfire
+   COLOUR+TYPE: forest green field, sand cards, amber accent; Lora titles, DM Sans body
+   LAYOUT: one centered column, hero scene, numbered gift rows, disclosure footer */
+:root{color-scheme:light dark;--bg:light-dark(#F1EBDF,#1B2318);--card:light-dark(#FBF8F2,#253021);--ink:light-dark(#22301F,#EEE7D9);--soft:light-dark(#5B6655,#B9B19F);--line:light-dark(#DDD3C1,#3A4735);--forest:#2F3B2C;--amber:light-dark(#A8622F,#E0A86C)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:'Lora',Georgia,serif;text-wrap:balance;line-height:1.08;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--forest);color:#F6F1E7}
+.hero svg{display:block;width:100%;height:auto}
+.intro{padding-top:8px;padding-bottom:36px}
+.intro p.kicker{margin:0 0 10px;color:#E0B07A;font-weight:700;font-size:15px}
+.intro h1{font-size:clamp(32px,7vw,48px)}
+.intro p.lede{margin:14px 0 0;color:#D4CCBA;font-size:17px;max-width:52ch}
+.flame{transform-origin:50% 100%;animation:flick 2.4s ease-in-out infinite}
+@keyframes flick{50%{transform:scaleY(.86) scaleX(1.06)}}
+</style>
+<header class="hero">
+  <svg viewBox="0 0 720 260" role="img" aria-label="Mountains at dusk with a small campfire">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F3B2C"/><stop offset="1" stop-color="#4E5B3F"/></linearGradient>
+    </defs>
+    <rect width="720" height="260" fill="url(#sky)"/>
+    <circle cx="560" cy="78" r="30" fill="#E8C48E" opacity=".9"/>
+    <path d="M0 200 L120 96 L200 160 L300 70 L420 170 L520 110 L640 180 L720 140 L720 260 L0 260Z" fill="#3E4C37"/>
+    <path d="M300 70 L330 96 L312 92 L300 104 L286 92 L270 98Z" fill="#E9E1D0" opacity=".85"/>
+    <path d="M0 228 L90 170 L190 214 L300 150 L410 220 L520 176 L640 226 L720 200 L720 260 L0 260Z" fill="#2A3527"/>
+    <g transform="translate(360 214)">
+      <path d="M-26 22 L26 10 M-26 10 L26 22" stroke="#8A5A3B" stroke-width="7" stroke-linecap="round"/>
+      <path class="flame" d="M0 -30 C14 -12 16 2 0 14 C-16 2 -14 -12 0 -30Z" fill="#E0A86C"/>
+      <path class="flame" d="M0 -14 C7 -4 8 4 0 10 C-8 4 -7 -4 0 -14Z" fill="#F6E2B8"/>
+    </g>
+  </svg>
+  <div class="wrap intro">
+    <p class="kicker">Learn with KaliAnn · Shop my outfits</p>
+    <h1>Earthy, Cozy and a Little Witchy</h1>
+    <p class="lede">Granola goth, cottagecore and crunchy mom outfits, with every piece linked. Pick a look to shop it.</p>
+  </div>
+</header>
+
+<style>
+.list{list-style:none;margin:0;padding:32px 0 8px;display:grid;gap:12px}
+.item{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.num{flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--amber);color:var(--amber);display:grid;place-items:center;font:700 18px 'Lora',Georgia,serif}
+.txt{flex:1}
+.txt h2{font-size:19px;font-family:'DM Sans',system-ui,sans-serif;font-weight:700;line-height:1.25}
+.txt p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.shop{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--forest);color:#F6F1E7;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;transition:transform .15s}
+.shop:hover{transform:translateY(-1px)}
+.shop:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+@media(max-width:520px){.item{flex-wrap:wrap}.txt{flex-basis:calc(100% - 60px)}.shop{width:100%;justify-content:center}}
+</style>
+<style>
+.looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;padding:32px 0 0}
+.look{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.look small{display:block;color:var(--amber);font-weight:700;font-size:13px}
+.look span{font:700 18px/1.25 'Lora',Georgia,serif}
+.look:hover{border-color:var(--amber)}
+.sec{font-size:24px;margin:36px 0 0}
+.back{display:inline-block;margin:24px 0 0;color:var(--amber);font-weight:700;text-decoration:none}
+</style>
+<main class="wrap">
+  <div id="home">
+    <h2 class="sec">Outfits</h2>
+    <div class="looks" id="looks"></div>
+    <h2 class="sec">Self care gifts for the outdoorsy woman</h2>
+  </div>
+  <a class="back" id="back" href="#" hidden>← All outfits</a>
+  <ol class="list" id="list"></ol>
+  <section id="granola-goth" class="outfit" hidden><ol class="list" id="goth"></ol></section>
+  <section id="midnight-fern" class="outfit" hidden><ol class="list" id="fern"></ol></section>
+  <section id="fungi-forager" class="outfit" hidden><ol class="list" id="fungi"></ol></section>
+  <section id="frosted-pine" class="outfit" hidden><ol class="list" id="pine"></ol></section>
+  <section id="hazel-chapter" class="outfit" hidden><ol class="list" id="t-hazel-chapter"></ol></section>
+  <section id="copper-muse" class="outfit" hidden><ol class="list" id="t-copper-muse"></ol></section>
+  <section id="cocoa-trail" class="outfit" hidden><ol class="list" id="t-cocoa-trail"></ol></section>
+  <section id="autumn-ember" class="outfit" hidden><ol class="list" id="t-autumn-ember"></ol></section>
+  <section id="plum-scholar" class="outfit" hidden><ol class="list" id="t-plum-scholar"></ol></section>
+  <section id="cranberry-rose" class="outfit" hidden><ol class="list" id="t-cranberry-rose"></ol></section>
+  <section id="river-nymph" class="outfit" hidden><ol class="list" id="river"></ol></section>
+  <section id="midnight-hour" class="outfit" hidden><ol class="list" id="hour"></ol></section>
+  <section id="winter-hearth" class="outfit" hidden><ol class="list" id="hearth"></ol></section>
+  <section id="champagne-moon" class="outfit" hidden><ol class="list" id="champ"></ol></section>
+  <section id="snowbound-fern" class="outfit" hidden><ol class="list" id="snow"></ol></section>
+  <section id="bewitched-rose" class="outfit" hidden><ol class="list" id="rose"></ol></section>
+  <section id="woodland-valentine" class="outfit" hidden><ol class="list" id="wood"></ol></section>
+</main>
+
+<style>
+footer{padding:24px 0 48px;color:var(--soft);font-size:14px}
+footer p{margin:0 0 8px}
+footer strong{color:var(--ink)}
+</style>
+<footer class="wrap">
+  <p><strong>As an Amazon Associate I earn from qualifying purchases.</strong> Buying through these links costs you nothing extra and supports this page.</p>
+  <p>Find more ideas on Pinterest at <a href="https://www.pinterest.com/learnwithkaliann/" style="color:var(--amber)">Learn with KaliAnn</a>.</p>
+</footer>
+
+<script>
+{
+  const TAG = 'learnwithkali-20';
+  const gifts = [
+    ['Merino wool hiking socks','Warm toes on the trail and at the fire','merino wool hiking socks women'],
+    ['Enamel camp mug','Morning coffee with a view','enamel camp mug'],
+    ['Lavender bath soak','For sore muscles after a long climb','lavender epsom salt bath soak'],
+    ['Sunrise gratitude journal','Five minutes of calm every morning','gratitude journal for women'],
+    ['Sherpa fleece pullover','The granola girl uniform','sherpa fleece pullover women'],
+    ['Rechargeable camp lantern','Soft glow for tent nights','rechargeable camping lantern'],
+    ['Silk sleep mask','Beauty sleep, even at the campsite','silk sleep mask'],
+    ['Herbal tea sampler','Chamomile, nettle, and rose','herbal tea sampler gift'],
+    ['Insulated water bottle','Cold on the lake, hot on the trail','insulated water bottle'],
+    ['Cozy camp blanket','Wrap up under the stars','outdoor camping blanket']
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const url = q => 'https://www.amazon.com/s?k=' + encodeURIComponent(q) + '&tag=' + TAG;
+  document.getElementById('list').innerHTML = gifts.map(([name, note, q], i) =>
+    `<li class="item"><span class="num">${i + 1}</span><div class="txt"><h2>${esc(name)}</h2><p>${esc(note)}</p></div><a class="shop" href="${url(q)}" target="_blank" rel="noopener sponsored">Shop on Amazon</a></li>`
+  ).join('');
+  const goth = [
+    ['Skeleton hands graphic crop tee','Red and black tie-dye','B0C3TT4Z3Q'],
+    ["Levi's cinch jeans",'Black wide-leg denim','B0DJWQ6KK5'],
+    ['Square-buckle belt','WERFORU black leather look','B0DMCY1JX2'],
+    ['Chunky cable-knit cardigan','Olive green, oversized','B0D2KWW2B6'],
+    ['Dr. Martens Molly platform boots','The edgy finishing touch','B07DWCTDRV'],
+    ['Layered moon and crystal necklace','Silver with amethyst-tone crystal','B0BWRWPDRS'],
+    ['Yuni Sophy convertible slouchy bag','Shoulder bag or backpack','B0GWZRTSDC'],
+    ['Mushroom tumbler','Coffee for study days','B0D9LW7JJB']
+  ];
+  const fern = [
+    ['Green butterfly lace camisole','SOLY HUX, olive with lace trim','B0B8SKVW54'],
+    ['Black floral lace long-sleeve top','Viracy sheer mesh layer','B0H6JCHZZJ'],
+    ['Black high-waisted straight-leg jeans','Easy everyday denim','B0FB8WV9SQ'],
+    ['Dr. Martens Molly platform boots','The edgy finishing touch','B07DWCTDRV'],
+    ['Square-buckle belt','WERFORU black leather look','B0DMCY1JX2'],
+    ['Silver crescent moon necklace','Sacina layered moon pendant','B0HB3K3M3C'],
+    ['Yuni Sophy convertible slouchy bag','Shoulder bag or backpack','B0GWZRTSDC'],
+    ['Gothic mushroom tumbler','Coffee for study days','B0D9LW7JJB']
+  ];
+  const render = (id, items) => document.getElementById(id).innerHTML = items.map(([name, note, asin], i) =>
+    `<li class="item"><span class="num">${i + 1}</span><div class="txt"><h2>${esc(name)}</h2><p>${esc(note)}</p></div><a class="shop" href="https://www.amazon.com/dp/${asin}?tag=${TAG}" target="_blank" rel="noopener sponsored">Shop on Amazon</a></li>`
+  ).join('');
+  render('goth', goth);
+  render('fern', fern);
+  render('pine', [
+    ['Olive waterproof windbreaker jacket','Little Donkey Andy, hooded','B08NDF2MG3'],
+    ['Cream sherpa quarter-zip pullover','Keeliya, cozy mid layer','B0H71WJ6TZ'],
+    ['Fleece-lined winter hiking pants','Wespornow, warm and water resistant','B08GKRLD4V'],
+    ['The North Face Chilkat insulated boots','Warm, grippy snow boots','B09TRY8J1B'],
+    ['Stanley insulated bottle','Hot cocoa on the trail','B0DR9PVSC9'],
+    ['TETON Sports hiking backpack','Room for layers and snacks','B09DRGW5RM'],
+    ['Cream knit pom-pom beanie','Cozy and cute on cold trails','B07TVG9PH7'],
+    ['Carhartt waterproof insulated gloves','Warm, dry hands in the snow','B0F7K5791D']
+  ]);
+  render('hearth', [
+    ['Trendy Queen oversized cable-knit sweater','Cream, cozy and roomy','B0FQBG3JFX'],
+    ['YITTY Ultraluxe olive leggings','Soft, with pockets','B0FPVHQRSM'],
+    ['EBMORE white slouchy thermal socks','Warm toes all winter','B0FB3WM8X1'],
+    ['Evshine chestnut faux-fur slippers','Cabin-cozy house shoes','B0GF7J5C48'],
+    ['FUQILA olive knit beanie','Chunky rib knit','B0B9RTGBVQ'],
+    ['KorhLeoh brown plaid fringe scarf','Brown and cream blanket scarf','B0G4WFHDX7'],
+    ['Stanley green Hammertone mug','Coffee stays hot through nap time','B0F7KFDLHD']
+  ]);
+  render('wood', [
+    ['Cream cropped cable-knit cardigan','Soft and cottage-cozy','B0H9KJJLXZ'],
+    ['Verdusa dusty rose floral midi skirt','Flowy, romantic florals','B0DZ2FKXKW'],
+    ['Vepose brown lace-up ankle boots','Woodland-walk ready','B0FGX359N5'],
+    ['Topbuti burgundy rose hair clips','A little rose in your hair','B0D73GWRY4'],
+    ['Gold pressed-flower heart locket','Sweet Valentine keepsake','B0DY34T2F1'],
+    ['Vintage brown saddle bag','Leather-look, everyday cute','B0F3282Q1M'],
+    ['EBMORE cream slouch socks','Peeking out of your boots','B0FB3WM8X1'],
+    ['NOVA Ceramics pink glazed coffee mug','For a slow Valentine morning','B0H417X4C1']
+  ]);
+  render('rose', [
+    ['GOBLES burgundy velvet square-neck mini dress','Puff sleeves, deep wine velvet','B07MT83Z7V'],
+    ['ARMOROSE sheer black tights','Warm enough for a February night','B0D9Q91BBS'],
+    ['Black chunky platform lace-up boots','The edgy finishing touch','B0DK1Q59SR'],
+    ['Beaux Bijoux silver crescent moon necklace','Dainty and a little witchy','B01H5S1VTI'],
+    ['LOVWIAN silver rose pendant necklace','Layer it with the moon','B0DY34G3JK'],
+    ['KKXIU black shoulder bag with gold buckle','Sleek date-night bag','B0GY12FZ2H']
+  ]);
+  render('snow', [
+    ['Orolay army-green quilted puffer parka','Long, warm and hooded','B0H8RZK38Y'],
+    ['Oatmeal cable-knit turtleneck sweater','The cozy layer underneath','B0HJ8WP8XB'],
+    ['Amazon Essentials black insulated snow pants','Waterproof for sledding and snow hikes','B0F352N6SH'],
+    ["Lands' End Expedition brown snow boots",'Fur-trimmed and warm','B0FWT6QT88'],
+    ['Cream pom-pom beanie, scarf and gloves set','All three, one cozy set','B0CF8XV38M'],
+    ['Olive vintage canvas backpack','Snacks, mittens and a thermos','B07V4D1BZG'],
+    ['Niorasen thermal cushioned socks','Toasty toes in the snow','B0FH23V8H7'],
+    ['Volhoply olive insulated water bottle','Hot cocoa stays hot','B0B361N8RT']
+  ]);
+  render('champ', [
+    ['Outoshe champagne satin midi skirt','Liquid shine for midnight','B0GKWPYFBZ'],
+    ['Black twist-front sweetheart top','Bell sleeves, a little romantic','B0B8SZH2ZB'],
+    ['Casuashion emerald cropped cardigan','The granola-green layer','B0FK8MQCRM'],
+    ['TYNDALL black heeled lace-up booties','Block heel, dance-floor ready','B0D769ZG1L'],
+    ['KKXIU black shoulder bag','Sleek little evening bag','B0DKMQ7958'],
+    ['VRIUA gold crescent moon necklace','A dainty moon for the new year','B0C8T6VG4J'],
+    ['Black velvet hair bow','The romantic finishing touch','B0HJ1JP5KF']
+  ]);
+  render('hour', [
+    ['BORIFLORS black mesh-sleeve midi dress','Ruched, square neck, mermaid hem','B0FRM34CQL'],
+    ['ARMOROSE black sheer pantyhose','Warm enough for a winter night out','B0D9Q91BBS'],
+    ['Black chunky platform combat boots','Lace-up, dance-all-night comfy','B0DK1Q59SR'],
+    ['Black velvet hair bow','The romantic finishing touch','B0HJ1JP5KF'],
+    ['Savlano gold double-starburst necklace','Starry lariat for midnight','B088C1L84K'],
+    ['The Sak Sequoia black shoulder bag','Soft leather hobo','B09Q6HXNV5']
+  ]);
+  render('river', [
+    ['Olive long-sleeve athletic top','Sun-friendly layer for the water','B0B12SPPWW'],
+    ['G Gradual black athletic shorts','Quick-dry with a liner','B08FH4KSYL'],
+    ['WHITIN black water shoes','Grip on rocks and docks','B0F371T7F7'],
+    ['NRS Ambient life vest','Forest green, built for paddling','B0CZSLC13K'],
+    ['STOVER waterproof roll-top backpack','Olive, keeps everything dry','B0DXZJZ2ZS'],
+    ['Volhoply insulated water bottle','Olive, ice-cold all day','B0B361N8RT'],
+    ['Suoso polarized sports sunglasses','Black, with a retainer strap','B0BZDBFCKL']
+  ]);
+  render('fungi', [
+    ['Black embroidered mushroom cardigan','BEAUDRM, mushrooms and ferns','B0G1LMD33F'],
+    ['Olive embroidered floral mesh top','Dokotoo sheer layer','B0FYCKLQ3K'],
+    ["Levi's Ribcage straight ankle jeans",'Classic blue wash','B0C9NP7FFP'],
+    ['Dr. Martens Molly platform boots','The edgy finishing touch','B07DWCTDRV'],
+    ['Square-buckle belt','WERFORU black leather look','B0DMCY1JX2'],
+    ['Silver crescent moon necklace','Sacina layered moon pendant','B0HB3K3M3C'],
+    ['Yuni Sophy convertible slouchy bag','Black, shoulder bag or backpack','B0GWZRTSDC'],
+    ['Gothic mushroom tumbler','Nqhsionv, coffee for study days','B0D9LW7JJB']
+  ]);
+  const thrift = {
+    'hazel-chapter': [
+      ['Cream cable-knit sweater vest','Collared V-neck, cropped','cream cable knit sweater vest collared women'],
+      ['Brown plaid pleated mini skirt','Low-rise, schoolgirl pleats','brown plaid pleated mini skirt'],
+      ['Dainty gold pendant necklace','Simple everyday layer','dainty gold pendant necklace women']
+    ],
+    'copper-muse': [
+      ['Rust striped maxi tank dress','Rib-knit, fitted','rust orange striped maxi tank dress'],
+      ['Gold bow hair clips','Tiny retro accent','gold bow hair clips'],
+      ['Tortoiseshell phone case','The brown-girl finishing touch','tortoise shell phone case']
+    ],
+    'cocoa-trail': [
+      ['Brown ribbed tie-front knit top','Sleeveless, bow front','brown ribbed tie front sweater vest women'],
+      ['Light-wash ripped jeans','High-rise, distressed knee','light wash ripped high waisted jeans women'],
+      ['Tortoiseshell oversized sunglasses','Worn on the head, of course','oversized tortoise sunglasses women'],
+      ['Gold chain phone strap','A little shine','gold chain phone strap']
+    ],
+    'autumn-ember': [
+      ['Burnt orange cropped long-sleeve top','Seamless workout-to-errands top','burnt orange seamless long sleeve crop top'],
+      ['Dark-wash high-rise jeans','Everyday skinny or straight','dark wash high rise jeans women'],
+      ['Dainty gold necklace','Simple layer','dainty gold necklace women']
+    ],
+    'plum-scholar': [
+      ['Plum cable-knit short-sleeve sweater','Tipped collar and cuffs','purple cable knit short sleeve sweater women'],
+      ['Brown straight-leg jeans','Chocolate denim','brown straight leg jeans women'],
+      ['Silver infinity pendant necklace','Delicate and simple','silver pendant necklace dainty']
+    ],
+    'cranberry-rose': [
+      ['Cream ribbed cropped cardigan','Button-front, cozy','cream ribbed cropped cardigan women'],
+      ['Burgundy bodycon mini dress','Soft rib knit','burgundy ribbed bodycon mini dress'],
+      ['Gold initial necklace','A personal touch','gold initial necklace dainty']
+    ]
+  };
+  Object.entries(thrift).forEach(([id, items]) => document.getElementById('t-' + id).innerHTML = items.map(([name, note, q], i) =>
+    `<li class="item"><span class="num">${i + 1}</span><div class="txt"><h2>${esc(name)}</h2><p>${esc(note)}</p></div><a class="shop" href="${url(q)}" target="_blank" rel="noopener sponsored">Shop similar</a></li>`
+  ).join(''));
+  const views = {
+    'hazel-chapter': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Bookish Style: The Hazel Chapter', lede: 'A cream cable-knit vest and a brown plaid mini, straight out of a library daydream. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'copper-muse': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Retro Earthy: The Copper Muse', lede: 'A rust striped maxi and tiny gold bow clips, easy seventies warmth. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'cocoa-trail': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Earthy Girl: The Cocoa Trail', lede: 'A brown tie-front knit, ripped light denim and tortoise sunglasses. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'autumn-ember': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Granola Girl: The Autumn Ember', lede: 'A burnt orange cropped long-sleeve and dark denim, cozy and simple. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'plum-scholar': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Dark Academia: The Plum Scholar', lede: 'A plum cable knit and chocolate denim for study days. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'cranberry-rose': { kicker: 'Learn with KaliAnn · Thrifted look', title: 'Cottagecore: The Cranberry Rose', lede: 'A cream cropped cardigan over a cranberry mini dress. My pieces are thrifted, so these are the closest similar finds. Tap any piece to shop it.' },
+    'winter-hearth': { kicker: 'Learn with KaliAnn · Cozy winter outfit', title: 'Crunchy Mom: The Winter Hearth', lede: 'A snow-day-at-home look: an oversized cable knit, olive leggings, slouchy socks, fuzzy slippers and a plaid scarf. Tap any piece to shop it.' },
+    'woodland-valentine': { kicker: 'Learn with KaliAnn · Valentine\'s Day outfit', title: 'Cottagecore: The Woodland Valentine', lede: 'A sweet, cozy Valentine\'s Day look: a cream cable-knit cardigan, a dusty rose floral midi skirt, brown lace-up boots, rose hair clips and a pressed-flower heart locket. Tap any piece to shop it.' },
+    'bewitched-rose': { kicker: 'Learn with KaliAnn · Valentine\'s Day outfit', title: 'Whimsy Goth: The Bewitched Rose', lede: 'A moody Valentine\'s Day look: a burgundy velvet mini dress, sheer black tights, chunky platform boots, layered silver moon and rose necklaces and a little black bag. Tap any piece to shop it.' },
+    'snowbound-fern': { kicker: 'Learn with KaliAnn · Winter outdoor outfit', title: 'Winter Granola: The Snowbound Fern', lede: 'A warm snow-day outfit for winter walks and sledding with the kids: an olive puffer parka, a cable-knit turtleneck, insulated snow pants, fur-trimmed boots and a cream knit set. Tap any piece to shop it.' },
+    'champagne-moon': { kicker: 'Learn with KaliAnn · New Year\'s Eve outfit', title: 'Granola Goth: The Champagne Moon', lede: 'A soft New Year\'s Eve look: a champagne satin midi skirt, a black sweetheart top, an emerald cardigan, lace-up booties and a gold crescent moon. Tap any piece to shop it.' },
+    'midnight-hour': { kicker: 'Learn with KaliAnn · New Year\'s Eve outfit', title: 'Granola Goth: The Midnight Hour', lede: 'A moody New Year\'s Eve look: a black mesh midi dress, sheer tights, platform boots, a velvet bow and a little gold starlight. Tap any piece to shop it.' },
+    'river-nymph': { kicker: 'Learn with KaliAnn · Paddle day outfit', title: 'Summer Granola: The River Nymph', lede: 'An olive and black kayaking and paddle boarding outfit: sun top, quick-dry shorts, water shoes, a real life vest and a dry bag. Tap any piece to shop it.' },
+    'granola-goth': { kicker: 'Learn with KaliAnn · Outfit inspo', title: 'Granola Goth Outfit', lede: 'Naturey but edgy: cozy knits, black denim, platform boots and a little moon magic. Tap any piece to shop it.' },
+    'midnight-fern': { kicker: 'Learn with KaliAnn · Granola goth', title: 'The Midnight Fern', lede: 'Outfit inspiration for the bookish, earthy, and a little dark at heart. Tap any piece to shop it.' },
+    'frosted-pine': { kicker: 'Learn with KaliAnn · Winter hiking outfit', title: 'Winter Granola: The Frosted Pine', lede: 'A warm, layered winter hiking outfit for snowy trails: waterproof shell, sherpa fleece, lined pants and insulated boots. Tap any piece to shop it.' },
+    'fungi-forager': { kicker: 'Learn with KaliAnn · Granola goth', title: 'The Fungi Forager', lede: 'A mushroom cardigan, a sheer green layer and platform boots, for the bookish, earthy, and a little dark at heart. Tap any piece to shop it.' }
+  };
+  const base = { kicker: document.querySelector('.kicker').textContent, title: document.querySelector('.intro h1').textContent, lede: document.querySelector('.lede').textContent };
+  const show = () => {
+    const key = location.hash.slice(1);
+    const v = views[key];
+    document.getElementById('list').hidden = !!v;
+    document.getElementById('home').hidden = !!v;
+    document.getElementById('back').hidden = !v;
+    document.querySelectorAll('.outfit').forEach(s => { s.hidden = s.id !== key; });
+    const t = v || base;
+    document.querySelector('.kicker').textContent = t.kicker;
+    document.querySelector('.intro h1').textContent = t.title;
+    document.querySelector('.lede').textContent = t.lede;
+    window.scrollTo(0, 0);
+  };
+  const order = ['woodland-valentine','bewitched-rose','snowbound-fern','champagne-moon','midnight-hour','winter-hearth','midnight-fern','fungi-forager','granola-goth','frosted-pine','river-nymph','cranberry-rose','plum-scholar','autumn-ember','cocoa-trail','copper-muse','hazel-chapter'];
+  document.getElementById('looks').innerHTML = order.filter(k => views[k]).map(k => {
+    const t = views[k].title, i = t.indexOf(':');
+    const style = i > 0 ? t.slice(0, i) : 'Outfit', name = i > 0 ? t.slice(i + 1).trim() : t;
+    return `<a class="look" href="#${k}"><small>${esc(style)}</small><span>${esc(name)}</span></a>`;
+  }).join('');
+  show();
+  addEventListener('hashchange', show);
+}
+</script>
+</body>
+</html>
